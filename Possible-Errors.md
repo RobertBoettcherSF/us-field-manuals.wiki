@@ -72,3 +72,15 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | 11-68 | Bedroom 18–22 °C (65–72 °F). | Usually cited 16–19 °C; 22 °C is warm (Okamoto-Mizuno 2012). | 16–19 °C |
 | 11-75 | Insomnia self-help: routine, relaxation, apps. | Omits first-line treatment CBT-I (AASM 2021; ACP 2016). | Add CBT-I |
 | 11-71 | Link `http://sleep.bhsai.org` (2B-Alert). | Dead as printed; https forwards to `2b-alert-web.bhsai.org`. | Current link |
+| Ch. 12 (≈10×), Table 12-2 | ACFT; entry test includes the leg tuck. | Change 2 leftover: ACFT replaced by the AFT on 1 June 2025; leg tuck replaced by the plank in 2022. | Current names |
+| Pregnancy box | "decrease the intensity or to stop vaginal bleeding…" | Garbled; a "stop exercise if:" heading is missing. ACOG list also includes dizziness, headache, chest pain, calf pain or swelling (ACOG CO 804, 2020). | ACOG list |
+| 12-47 | Pregnancy: 3–5 sessions/week of 60–90 min. | Consensus: at least 150 min/week over 3+ days (ACOG 804; Mottola 2018; WHO 2020). | 150 min/week |
+| Pregnancy box | Running capped at 45 min to protect blood flow. | No time cap in guidelines; concerns are heat, fluids and warning signs (ACOG 804). | Army rule, noted |
+| Pregnancy box | RPE 5–7 = moderate. | Scale unnamed; on 0–10, moderate is 5–6, 7 is vigorous (Borg 13–14) (ACSM 11th ed.). | 5–6 / talk test |
+| Pregnancy box | Postpartum depression appears "between 3 and 4 months". | Usually starts within the first weeks; risk lasts the first year (ACOG CO 757; DSM-5-TR). | Textbook |
+| Pregnancy box | "Hydrotherapy" listed as safe. | Normal pool fine; avoid hot tubs and saunas (ACOG 804). | Textbook |
+| 12-45 | Heart rate below 100 bpm means recovered. | Resting HR rises 10–20 bpm in pregnancy; use RPE or talk test (ACOG 804). | Talk test |
+| 12-12 | Detraining starts after 14 days. | Right for endurance; strength holds 3–4 weeks (Mujika & Padilla 2000). | Textbook |
+| 12-48 | Run 3×/week by 12 weeks postpartum. | Only after pelvic-floor and impact screening (Goom, Donnelly & Brockwell 2019). | Screening first |
+| 12-17 | "Two- or three-mile run assessments". | Army test is 3.2 km (2 mi); 4.8 km (3 mi) is the Marine Corps test. | n/a |
+| Table 12-9, 12-39, Table 12-10 | "Two fingers wider than two fingers"; "after 0800 or before 1600"; "Career Options 8". | Typos: "two fingers wide"; "between 08:00 and 16:00"; stray "8". | Corrected |
