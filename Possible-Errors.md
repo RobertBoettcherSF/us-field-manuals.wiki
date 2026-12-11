@@ -144,3 +144,18 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | 2-129 vs 2-2 | Development happens "even if supervisors do nothing". | Contradicts 2-2; experience needs feedback to become learning (Kolb 1984; DeRue & Wellman 2009). | Stretch plus feedback |
 | 2-78 | Scale 1–10. | Solution-focused scaling uses 0–10 (de Shazer 1985). | 0–10 |
 | 2-133 | References as a screening tool. | Weak predictor (r ≈ .26) vs structured interview ≈ .42 (Schmidt & Hunter 1998; Sackett et al. 2022). | Rank by validity |
+| 3-4 | Sub-questions printed as top-level bullets. | Nesting lost. | Nested list |
+| 3-47 | "teach the material someone else" | Missing "to". | Corrected |
+| Box p. 3-11 | "Stillwell" | Spelling: Stilwell. | Stilwell |
+| Box p. 3-11 | Stilwell "deftly … built rapport with Chiang". | The relationship was notoriously hostile; Chiang forced his recall in Oct 1944 (Romanus & Sunderland, CMH 1956; Tuchman 1971). | Language skill as an asset, recall noted |
+| Box p. 3-11 | 1926 battalion "near Beijing". | 15th Infantry at Tianjin, about 120 km (75 mi) away (Tuchman 1971). | Tianjin |
+| 3-63 | Calling it confirmation bias "implies a conscious process". | Confirmation bias is mostly unconscious (Nickerson 1998). | Textbook definition |
+| 3-64 + box | Dominance structuring "ensures the best solution". | Montgomery 1983 describes how people prop up a favourite option, so it is bias-prone. | Use after a pre-mortem, list drawbacks |
+| 3-42 | Memory stores by senses (taste, smell). | Close to the learning-styles myth (Pashler et al. 2008); words plus pictures is supported (Paivio 1986). | Words + diagrams |
+| 3-42 | Highlighting as a technique. | Low utility; self-testing and spacing are high utility (Dunlosky et al. 2013). | Self-testing |
+| 3-66 | SQ3R "most … effective". | Mixed evidence for the package; recite and review carry it (Roediger & Karpicke 2006; Dunlosky et al. 2013). | Moderate; stress Recite + Review |
+| 3-44 | Deliberate practice = attempt, analyse, retry. | Also needs tasks aimed at weak points, immediate feedback, full focus; explains about 12% of skill differences (Ericsson 1993; Macnamara 2014). | Full definition, moderate |
+| Table 3-4 | "Tell others about your intentions." | Announcing a goal can replace the effort; reporting progress to a checker works (Gollwitzer 2009; Harkin 2016). | Report progress to a partner |
+| Table 3-4 | No if-then planning. | If-then plans are the best-supported anti-procrastination tool, d ≈ 0.65 (Gollwitzer & Sheeran 2006). | Added |
+| 3-87 | Subjective measures "often sufficient". | Self-assessment correlates only r ≈ .29 with performance (Zell & Krizan 2014). | ≥1 objective measure per goal |
+| 3-36 | Too hard hurts motivation. | Performance rises with difficulty while commitment holds; learning goals for new tasks (Locke & Latham 2002). | Hard goals with commitment |
