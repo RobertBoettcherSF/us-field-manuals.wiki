@@ -110,3 +110,18 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | 14-51 | Peak can't last more than 3 weeks. | Rule of thumb, not a physiological limit (Bosquet 2007; Meeusen 2013). | Noted |
 | Ch. 14 | ACFT (124×), leg tuck, standing power throw; running-skill assessments in Tables 14-6 and 14-7. | Change 2 leftovers: AFT since 1 June 2025, plank since 2022, throw dropped; running skill removed. | Generic movements |
 | Back matter | Glossary ACFT events; index "running skill"; DGA 2015–2020 link 404; army.mil/acft (now /aft); FM 7-0 (2016, now 2021); SOF nutrition guide linked on unofficial navyseals.com. | Stale after Change 2. | Current sources |
+
+## FM 6-22 Developing Leaders (Nov 2022, incl. C2)
+
+| Para | Manual says | Textbook / issue | Guide follows |
+|---|---|---|---|
+| Table 1-2 title, 1-6, 1-9, 1-19, 1-28 | "Characteristics of and effective…"; "ADP 7 0"; "though self-assessments"; "a diverse groups'"; "attitudes… pays". | Typos. | Corrected |
+| 1-7 | "…capabilities. accountability for implementation…" | Broken sentence fragment. | n/a |
+| 1-18 | Climate "depends on the personalities within a unit". | Shaped mainly by the leader's practices (Schneider et al. 2013; Zohar 2000); ADP 6-22 makes the leader responsible. | Textbook |
+| 1-18 | Safe = "not threatened by unwarranted criticism". | Psychological safety = safe to take interpersonal risks, e.g. admit errors, disagree (Edmondson 1999). | Edmondson |
+| Table 1-2 | Effective teams share off-duty sports and meals. | Task commitment drives performance; social cohesion link is small (r ≈ .25) and runs mostly from performance to cohesion (Mullen & Copper 1994; Carron 2002). | Task focus |
+| Fig. 1-2 | Team cycle Form → Enrich → Sustain, no conflict phase. | Forming, storming, norming, performing, adjourning (Tuckman 1965/1977). | Tuckman |
+| 1-4 | "Army research shows…" (uncited) on learning at work. | On-the-job learning supported, but 70-20-10 ratio unevidenced (McCall et al. 1988; Clardy 2018). | No ratio |
+| Callout p. 1-6 | Walking around is "the most effective" method. | Unsourced; badly done walk-arounds can backfire (Tucker & Singer 2015). | Useful, not best |
+| 1-28 | "Six leadership levels" plus self-management. | 7 stages from the Leadership Pipeline (Charan et al. 2001), uncredited; ADP 6-22 uses 3 levels. | Credited |
+| Acknowledgements | "4-65–3-71"; "2 134". | Typos (3-65 to 3-71). | n/a |
