@@ -44,8 +44,8 @@ Decisions by the project owner while reading, applied to the guide.
 | **Textbook defaults** | Where the manual is wrong, unclear or disagrees with itself or the literature, the guide follows the textbook version and the row goes on [[Possible Errors]], citing sources |
 | **History and example boxes are corrected, never dropped or left uncorrected** | Each box appears only as a corrected version with sources, plus an error row for every factual slip (Grant and McPherson, Stilwell, the Warrior Ethos wording; fictional vignettes get a civilian version) |
 | **Journal format (example routine)** | Daily at 20:00, about 10 minutes: a short review of one event, a rotating journal prompt, a milestone check, an if-then plan for tomorrow |
-| **Daily numbers (example routine)** | Pages or documents scanned (as many as possible), coffees, beers, exercise minutes, sleep (7–9 h), and a smoke-free streak |
-| **Streak approach** | Log the current streak and the longest streak; a lapse resets only the current one and the record is never reset. The aim is a longer abstinence period, not a cigarette count |
+| **Daily numbers (example routine)** | One or two measurable numbers per goal (output, intake, exercise minutes, sleep), read weekly as a trend |
+| **Streak approach** | For a habit to break, log the current and longest abstinence streak; a lapse resets only the current one, never the record |
 | **Weekly review** | A red/amber/green scorecard read by trend (two ambers in a row count as red), with a predicted-versus-actual output check |
 | **Brainwriting instead of group brainstorming** | The manual recommends interactive brainstorming about ten times; the evidence favours individual-first idea generation, so the guide uses brainwriting (for six people, the 6-3-5 method) |
 | **Scope** | Group programme for 15 or fewer people; Army logistics, staffing and systems dropped; metric units first |
