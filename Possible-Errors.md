@@ -21,3 +21,10 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | 6-33 vs 4-8 | Anaerobic glycolysis "30 seconds to three minutes" vs up to 90 seconds in 4-8. | Inconsistent within the manual. | Note both |
 | Table 6-5 examples | 800 m in 3:45 (zone 3) and 1 mile in 7:30 (zone 2) are the same pace. | Example column unexplained / inconsistent. | Omit examples |
 | 6-5 vs 4-26 | "Absolute workload" = a person's maximum capacity (6-5) vs the task's demand (4-26). | Inconsistent definition. | Use 4-26 |
+| Table 7-3 | Times vs "3 mph": 2 mi in 35±5 min, 4 mi in 65±5 min, then 4 mi in 90±5 min. | Inconsistent: implied paces are 3.0-4.0, 3.4-4.0 and 2.5-2.8 mph. | Use stated times; label pace as derived |
+| Table 7-3 vs 7-9 | Weeks 4 and 8 raise load and distance together; week 8 jumps ~20-25 lb; loads reach 60-80 lb. | Breaks 7-9's one-change-per-week and 30%-of-body-weight caution. Load-carriage research (Knapik et al.): gradual increases (~10%/week), sustained loads ≤ ~30% body weight. | Textbook |
+| 7-9 vs Table 7-2 | Ruck march every week (7-9) but only weeks 2 and 4 in Table 7-2. | Inconsistent. | One march per week |
+| 7-12 | All soldiers complete the advanced swimmer level annually; also only water units need it. | Self-contradictory; probably means basic level. | Basic level for all |
+| 7-13 | Trainer recertification "annually" and "every two years". | Self-contradictory. | Note both |
+| 7-10, Index | Water survival at "7-26 through 7-47"; index lists "running skill, 7-10-7-24", "swimming, 7-25-7-47". | Stale numbering after Change 2; water survival is now 7-10 to 7-32. | Use current numbering |
+| Running leftovers (all) | "Running skill" still appears in the Introduction, 1-23, 2-8, ch. 7 opening, 7-9, a ch. 9 goal example, two ch. 14 schedules and the Index. | Change 2 says running skill was removed (Pose Method text is gone). Running Drills 1-7 (ATP 7-22.02) are separate and not leftovers. | Omit |
