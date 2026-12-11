@@ -84,3 +84,15 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | 12-48 | Run 3×/week by 12 weeks postpartum. | Only after pelvic-floor and impact screening (Goom, Donnelly & Brockwell 2019). | Screening first |
 | 12-17 | "Two- or three-mile run assessments". | Army test is 3.2 km (2 mi); 4.8 km (3 mi) is the Marine Corps test. | n/a |
 | Table 12-9, 12-39, Table 12-10 | "Two fingers wider than two fingers"; "after 0800 or before 1600"; "Career Options 8". | Typos: "two fingers wide"; "between 08:00 and 16:00"; stray "8". | Corrected |
+| 13-2 | Successful teams give 3× more positive than negative feedback. | Debunked "positivity ratio" (Brown, Sokal & Friedman 2013); no ratio validated. | "More positive than critical", no number |
+| 13-26 | Beecher coined "placebo effect" in the 1940s. | Term in print by 1920; Beecher's 1955 paper popularised it, figures later called overstated (Kienle & Kiene 1997). | Textbook |
+| 13-16 | A houseplant improves indoor air. | Needs ~10–1,000 plants/m² to match ventilation (Cummings & Waring 2020); mood benefit real. | Mood only |
+| 13-19 | Eat breakfast; eat most calories early. | No weight benefit (Sievert 2019; Ruddick-Collins 2022). | Optional |
+| 13-19 vs ch. 11 | "Cut back on caffeine". | Contradicts ch. 11 doses; ≤ 400 mg/day fine for healthy adults (EFSA 2015). | 400 mg/day |
+| 13-9, 13-10 | Mindfulness lowers blood pressure, inflammation, boosts immunity. | Moderate evidence only for anxiety, depression, pain (Goyal 2014; AHA 2017). | Graded claims |
+| 13-27 | CBT = "modifying thoughts in a positive way". | Realistic, not positive, thinking (Beck 2020). | Textbook |
+| 13-18 | Volunteering: 76 % healthier, 94 % better mood, 96 % more purpose. | Self-reported, no control group (UHG 2013; Jenkinson 2013). | Association only |
+| 13-24 | Spirituality "can decrease" PTSD and depression risk. | Associations, not causation (Koenig 2012; VanderWeele 2016). | Association only |
+| 13-20 | Under 5 h vs over 7 h of sleep. | Reference is 7–8 h; > 9 h also carries risk (Cappuccio 2011). | 7–9 h |
+| Ch. 13 Source Notes | Benefits at 13-25, placebo at 13-27–28. | Actually 13-24 and 13-26. | n/a |
+| 13-7 | Mindfulness definition, uncredited. | It is Jon Kabat-Zinn's. | Credited |
