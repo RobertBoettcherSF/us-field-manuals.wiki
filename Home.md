@@ -1,3 +1,31 @@
-Welcome to the us-field-manuals wiki!
+# US Field Manuals
 
-First page first save
+A companion wiki to [us-field-manuals](https://github.com/RobertBoettcherSF/us-field-manuals): we go through US military field manuals one at a time and record what each one is good for.
+
+## How we work
+
+1. Pick a manual from the catalogue in the repo.
+2. Download the official PDF (Distribution A, approved for public release) from the [Army Publishing Directorate](https://armypubs.army.mil/) or another listed source.
+3. Read it and write a reading log here: scope, key chapters, useful takeaways, and how it relates to other manuals.
+4. Write the plain-language guide in the repo under `guides/`.
+
+## Manuals worked through
+
+| Manual | Title | Edition | Wiki page | Guide |
+|---|---|---|---|---|
+| | | | | |
+
+## Policy
+
+- Every manual goes into the complete catalogue.
+- Controversial manuals (for example interrogation, psychological operations, weapons employment, explosives, nuclear, biological and chemical employment) are **listed only**. We write no guides or reading logs for them.
+- We only use material marked Distribution A as a basis.
+
+## Licence
+
+The repo's own work (the catalogue structure, guides and wiki text) is MIT licensed. The manuals themselves are US government works and in the public domain (17 U.S.C. 105). This project is not official and not endorsed by the US Department of Defense.
+
+## Sidebar
+
+- [[Home]]
+- [[Reading Log Template]]
