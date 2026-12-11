@@ -409,3 +409,8 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | Glossary, section I | "Reg — regulation" | Never used in the manual; the references use "AR" | Drop |
 | Glossary, section I | Lists "2LT" but not CPT (34 uses), SFC, LTC, COL, 1LT, 1SG | Rank abbreviations are listed inconsistently | Guide uses no ranks |
 | Glossary, sections I–II | EXEVAL is an acronym entry; no entry for "external evaluation" (defined in H-1 and 5-6), "blended training" (J-8) or "integrated training environment" (J-9) | Glossary Section II holds only 8 terms, while the text defines more terms the preface says appear in both places | Guide glossary defines them in plain words |
+
+## FM 6-0 Commander and Staff Organization and Operations (May 2022)
+
+| Para | Manual says | Textbook/check | Type |
+|---|---|---|---|
