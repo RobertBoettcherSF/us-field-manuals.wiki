@@ -55,3 +55,20 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | 10-5 | RFRA covers a policy that "hinders" religious exercise. | Legal test is "substantial burden", allowed only for a compelling interest by the least restrictive means (42 U.S.C. § 2000bb-1; DoDI 1300.17). | Not in guide (US law) |
 | 10-6 | Establishment Clause bars "unfair" use of authority to "unduly promote" religion. | Softer than the standard (no establishing, endorsing or coercing; since Kennedy v. Bremerton 2022, historical practices test). | Not in guide (US law) |
 | 10-8 | Calls DoD 5500.07-R a "DODD". | It is the Joint Ethics Regulation, not a directive; quote's origin unverified. | n/a |
+| 11-1, 11-3, 11-12, 11-16, 11-30 | "No such thing as too much sleep". | Consensus 7–9 h; habitual > 9 h is associated with worse health, causality unclear (AASM/SRS 2015; NSF 2015; Cappuccio 2010). | 7–9 h, more if in debt |
+| 11-3 vs 11-11 | Need 7–9 h vs 7–8 h. | Inconsistent; consensus 7–9 h (NSF 2015). | 7–9 h |
+| 11-6 vs 11-23 | Sleep in on days off to repay debt. | Weekend catch-up only partly reverses harm (Depner 2019). | Earlier bedtime |
+| 11-23 | Social jet lag = "mild sleep restriction". | Defined as the body-clock mismatch between work and free days (Wittmann 2006). | Textbook |
+| Intro, 11-9 | Brain is "the only organ" that needs sleep. | Sleep loss also harms immune, metabolic and cardiovascular function (Besedovsky 2019). | Textbook |
+| 11-35 | Jet lag mostly gone after 3–4 days. | About 1 day per time zone (Waterhouse 2007; AASM 2007). | Textbook |
+| 11-38 | Don't adjust before travelling. | Shifting ~1 h/day beforehand with timed light helps (Eastman & Burgess 2009). | Textbook |
+| 11-40 | Melatonin "does not increase actual sleep time". | Low doses shift the body clock and reduce jet lag (Cochrane 2002; AASM 2007). | Option, ask a doctor |
+| 11-40 | "Go to bed when the sun goes down". | Unworkable at high latitudes (Berlin sunset ~16:00 in December); follow local clock time. | Local clock |
+| 11-39, 11-40, 11-61 | Stop caffeine 6 h before sleep. | 6 h is a minimum; 400 mg at 6 h still cut sleep > 1 h (Drake 2013). | ≥ 6 h, ideally ~8 h |
+| Table 11-2 | Up to 5 × 200 mg = 1,000 mg in 24 h, no daily cap. | EFSA 2015: 400 mg/day for healthy adults; military studies ~600–800 mg (McLellan 2016). | 400 mg/day |
+| 11-61 | Caffeine doesn't improve reaction time. | It does when sleep-deprived (McLellan 2016; IOM 2001). | Textbook |
+| 11-64 | "Fat proteins". | Typo for "lean proteins". | Lean |
+| 11-65 | Alcohol broken down at "one ounce per hour" (30 mL). | ~1 standard drink/hour (US drink = 14 g ≈ 18 mL alcohol) (NIAAA). | ~1 drink/h |
+| 11-68 | Bedroom 18–22 °C (65–72 °F). | Usually cited 16–19 °C; 22 °C is warm (Okamoto-Mizuno 2012). | 16–19 °C |
+| 11-75 | Insomnia self-help: routine, relaxation, apps. | Omits first-line treatment CBT-I (AASM 2021; ACP 2016). | Add CBT-I |
+| 11-71 | Link `http://sleep.bhsai.org` (2B-Alert). | Dead as printed; https forwards to `2b-alert-web.bhsai.org`. | Current link |
