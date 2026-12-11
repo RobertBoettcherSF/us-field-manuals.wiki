@@ -14,3 +14,10 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | 5-10 | Taper reduces "frequency and duration". | Textbook keeps frequency nearly unchanged (cut 20% or less), keeps intensity, shortens sessions. | Textbook |
 | Table 5-1 vs 5-18 | Build volume "moderate to high" (table) but "increased volume" (5-18). | Inconsistent. Classic linear periodization lowers volume as intensity rises. | Textbook |
 | 5-22 | Base-period guidance placed under the Recovery heading. | Misplaced paragraph. | Treat as base-period advice |
+| 6-8 vs Table 6-4 | Hypertrophy load "65-85 percent" (6-8) but 70-85% (table). | Inconsistent. NSCA textbook: 67-85% 1RM, 6-12 reps, 30-90 s rest. | Textbook |
+| Table 6-4 (power) | Repeat-effort power 90% 1RM x 3-5; single-effort 80% x 1-2. | Looks swapped. NSCA: single-effort 80-90% x 1-2; multiple-effort 75-85% x 3-5. | Textbook |
+| Table 6-5 vs 6-6 | Zones in % of max HR (6-5); Karvonen uses % of HR reserve (6-6), but 6-6 caption calls the result "60% to 80% of age-predicted MHR". | Two methods mixed and mislabelled. For age 30: 60-80% HRR = 138-164 bpm, 60-80% HRmax = 114-152 bpm. ACSM keeps them separate. | Karvonen (HR reserve), labelled |
+| 6-32 | Aerobic training "reduces the Soldier's lean muscle". | Overstated: only with very high volume, calorie deficit or no strength training. | Textbook |
+| 6-33 vs 4-8 | Anaerobic glycolysis "30 seconds to three minutes" vs up to 90 seconds in 4-8. | Inconsistent within the manual. | Note both |
+| Table 6-5 examples | 800 m in 3:45 (zone 3) and 1 mile in 7:30 (zone 2) are the same pace. | Example column unexplained / inconsistent. | Omit examples |
+| 6-5 vs 4-26 | "Absolute workload" = a person's maximum capacity (6-5) vs the task's demand (4-26). | Inconsistent definition. | Use 4-26 |
