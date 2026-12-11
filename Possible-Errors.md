@@ -41,3 +41,13 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | 8-43 | "Do not lose minimal sodium". | Double negative. | Reworded |
 | 8-23, 8-39 | Weight loss 230–450 g/week; caffeine under 200 mg. | Conservative, not wrong (NIH/CDC 0.5–1 kg/week; EFSA 2015 up to 400 mg/day). | Manual, noted |
 | Ch. 8 sources | Source Notes cite 2015–2020 Dietary Guidelines; 8-53 links "Army Public Health Center". | Outdated after C2 (values match 2020–2025 edition; centre renamed 2023). | Current names |
+| Table 9-1 | Concentration grid: find numbers "in ascending order". | Printed grid has 27 twice and lacks 6, 18 and 22, so it cannot be completed. Standard grid is 10×10 with 00–99 (Harris & Harris 1984). | Our own correct grid |
+| 9-49 | "The majority of communication is nonverbal". | Misreads Mehrabian's 7-38-55, which applied only to feelings in contradictory messages (Mehrabian 1971; Lapakko 1997). | Omit claim |
+| 9-36 | Yerkes-Dodson as the stress vs performance law. | 1908 study was on mice, shock and learning; current models are individual optimal zones (IZOF) and catastrophe models (Teigen 1994; Weinberg & Gould). | Individual zones |
+| Table 9-3 | Fixed heart-rate bands (115–145 / 145–174 / 175+ bpm) predict breakdown under fear. | Practitioner framework (Grossman & Christensen 2004), cut-offs not validated. | Illustrative only |
+| 9-16 | Cognitive load "is the amount of information ... memorize in the short-term". | That is working-memory capacity; load is the demand a task places on it (Sweller 1988). | Textbook |
+| 9-19 | Uses both "extraneous" and "extrinsic" load. | The term is "extraneous" (Sweller et al. 1998). | Extraneous |
+| 9-20 | "Maximize germane load". | Revised theory no longer treats germane load as a separate type (Sweller 2010); advice still useful. | Noted |
+| 9-52 vs 3-20 | Task cohesion = "the amount of work Soldiers perform together". | Shared commitment to group goals, as 3-20 says (Carron et al. 1985). | Textbook |
+| 9-32 | Slow breathing helps "oxygen exchange". | ~6 breaths/min is right, but benefit is mainly heart-rate variability and calming (Lehrer & Gevirtz 2014). | Textbook |
+| Table 9-4 | "Running Skill Drills before and after each run". | Change 2 leftover (running skill removed). | Omit |
