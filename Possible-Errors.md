@@ -28,3 +28,16 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | 7-13 | Trainer recertification "annually" and "every two years". | Self-contradictory. | Note both |
 | 7-10, Index | Water survival at "7-26 through 7-47"; index lists "running skill, 7-10-7-24", "swimming, 7-25-7-47". | Stale numbering after Change 2; water survival is now 7-10 to 7-32. | Use current numbering |
 | Running leftovers (all) | "Running skill" still appears in the Introduction, 1-23, 2-8, ch. 7 opening, 7-9, a ch. 9 goal example, two ch. 14 schedules and the Index. | Change 2 says running skill was removed (Pose Method text is gone). Running Drills 1-7 (ATP 7-22.02) are separate and not leftovers. | Omit |
+| 8-26 | Protein 1.2–2.0 g/kg "(~0.55–0.9 ounces/pound)". | Unit slip: should be grams per pound (ounces would mean 34–56 g/kg). ACSM/AND/DC 2016. | 1.2–2.0 g/kg |
+| 8-36 | After training 50–100 g carbohydrate "(2 g/kg)" plus 15–25 g protein "(5–9 g protein per 100 g carbohydrate)"; 30–60 min window "critical". | Figures contradict each other. Consensus: ~1.0–1.2 g/kg carbohydrate, 0.25–0.3 g/kg protein (~20–40 g); fast window matters mainly if training again within ~8 h. ACSM/AND/DC 2016; ISSN 2017. | Textbook |
+| 8-41 vs 8-43 | Sodium 1–2 g/L "(¼ tsp per quart)" vs ideal drink 0.35–0.69 g/L. | Three different values (¼ tsp salt per 0.95 L ≈ 0.6 g/L sodium). ACSM 2007: 0.46–0.69 g/L. | 0.5–0.7 g/L |
+| Table 8-3 vs 8-63 | Hourly fluid cap 1.5 L vs 1 L. | Inconsistent. TB MED 507: ~1.4 L/h, ~11.4 L/day. | ≤ ~1.4 L/h |
+| Table 8-3 vs 8-64 | Replace ~1.6 L vs ~1 L per kg lost. | Inconsistent. ACSM 2007: 1.25–1.5 L per kg. | ~1.5 L/kg |
+| 8-73 | Carbohydrate produces more heat in digestion than fat or protein. | Wrong for protein: thermic effect protein ~20–30%, carbohydrate ~5–10%, fat ~0–3% (Westerterp 2004). | Textbook |
+| 8-18 | "Two-compartment (lean body mass and fat-free mass)". | Compartments are fat mass and fat-free mass, as 8-17 says. | Textbook |
+| 8-61 | Highest sweat rates "over five quarts" (~4.7 L) per hour. | ~3.7 L/h is the highest documented (Armstrong et al. 1986). | ~3.7 L/h |
+| 8-85 | 1–4 kg (2–8 lb) "equivalent to 1–3 quarts". | 3.6 kg ≈ 3.6 L, nearly 4 quarts. | 1–4 L |
+| 8-37 | Under 1% fluid loss already impairs thinking. | Consensus threshold ~2% (ACSM 2007; EFSA 2010). | ~2% |
+| 8-43 | "Do not lose minimal sodium". | Double negative. | Reworded |
+| 8-23, 8-39 | Weight loss 230–450 g/week; caffeine under 200 mg. | Conservative, not wrong (NIH/CDC 0.5–1 kg/week; EFSA 2015 up to 400 mg/day). | Manual, noted |
+| Ch. 8 sources | Source Notes cite 2015–2020 Dietary Guidelines; 8-53 links "Army Public Health Center". | Outdated after C2 (values match 2020–2025 edition; centre renamed 2023). | Current names |
