@@ -336,3 +336,16 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | H-3 vs H-4 | Both paragraphs say the senior commander designates the chief evaluator and trains and certifies evaluators and OPFOR | Repetition | Redundant; guide merges |
 | H-8 | "Following the EXEVAL dialogues with the evaluated unit commander regarding EXEVAL results …" | Garbled (missing comma/verb form: "Following the EXEVAL, dialoguing with …") | Typo |
 | H-10 | "the **agreed upon** training objectives" | Compound adjective needs hyphens ("agreed-upon") | Typo |
+| I-14 vs 3-4, Fig 3-1, Table I-1, G-8 | I-14: crawl = leader walks through the objective, walk = dry or blank-fire rehearsal, run = live iteration. Table I-1: Tables I–II "crawl", III "walk", IV–VI "run". Fig 3-1: crawl = class, walk = lane training, run = FTX. G-8: crawl = certification lane | Four different mappings of crawl-walk-run within one manual | Inconsistency; the guide uses only the general definition from 3-4 (simple → complex) |
+| I-20 vs I-14 | I-20 sends readers to **AR 385-63** for surface danger zones and deviations; I-14 cites **DA Pam 385-63** for live-fire requirements | The detailed range-safety criteria are in DA Pam 385-63; AR 385-63 sets policy. The two paragraphs point to different publications for the same subject | Probable reference error (no guidance; weapons) |
+| I-20 | "… debris, and components resulting from **the firing, launching, or detonation**." | Missing noun after "the" (e.g. "of weapons and munitions") | Typo |
+| I-7, I-12 (×2), I-23, I-24, I-37 | "**a** LFX" (6 times) | "LFX" is read as letters ("el-ef-ex"), so the article is "an" | Typo |
+| I-13 | "an individual or **units** ability" | Missing apostrophe ("unit's") | Typo |
+| I-19 | "It is a **leaders'** responsibility" | Should be singular possessive ("a leader's") | Typo |
+| I-21 | "initiate fires at **desired instant**" | Missing article ("at the desired instant") | Typo |
+| I-27 | "primary, alternate, subsequent, and **tertiary** positions" | Doctrine uses primary, alternate, **supplementary** and subsequent positions (ATP 3-21.8); "tertiary" is not a doctrinal term here | Terminology error (no guidance) |
+| I-7 | "TOW (for **tube launched, optically tracked, wire guided**)" | Compound adjectives need hyphens ("tube-launched, optically tracked, wire-guided") | Typo |
+| I-8 vignette | "This integration resulted in **the removal the** 'range-ism'" | Missing "of" | Typo |
+| I-39 | "**Commanders-to-commander** dialogues" | Elsewhere "commander-to-commander dialogues" (e.g. 3-7, 4-23, A-1) | Typo |
+| I-38 vignette | "the BCT commander **would observe** … **would follow** … Indirectly, this task **provided** …" | Tense shifts between conditional and past within the vignette | Typo (style) |
+| I-4 vs I-7 | Both say to keep subordinate leaders in position or re-certify new leaders if there's no time to repeat lower-level live fire | Repetition | Redundant |
