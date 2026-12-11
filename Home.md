@@ -13,7 +13,7 @@ A companion wiki to [us-field-manuals](https://github.com/RobertBoettcherSF/us-f
 
 | Manual | Title | Edition | Wiki page | Guide |
 |---|---|---|---|---|
-| FM 7-22 | Holistic Health and Fitness | Oct 2020 incl. C2 | [[FM-7-22]] | [Physical readiness](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/physical-readiness.md) |
+| FM 7-22 | Holistic Health and Fitness | Oct 2020 incl. C2 | [[FM-7-22]] ([[FM-7-22-Reading-Log]]) | [Physical readiness](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/physical-readiness.md) |
 
 ## Policy
 
