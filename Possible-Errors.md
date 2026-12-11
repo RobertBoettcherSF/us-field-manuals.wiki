@@ -96,3 +96,17 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | 13-20 | Under 5 h vs over 7 h of sleep. | Reference is 7–8 h; > 9 h also carries risk (Cappuccio 2011). | 7–9 h |
 | Ch. 13 Source Notes | Benefits at 13-25, placebo at 13-27–28. | Actually 13-24 and 13-26. | n/a |
 | 13-7 | Mindfulness definition, uncredited. | It is Jon Kabat-Zinn's. | Credited |
+| Table 14-20, 2-1 | Foot march of 16 km (10 mi) in 60 min. | That is 16 km/h, a fast run; at the manual's own ~6.4 km/h it takes ~2.5 h (ATP 3-21.18). | ~2.5 h |
+| 14-24 vs 14-35 | "Running Drills 1 through 6" vs "1–7". | There are 7 drills. | 7 |
+| 14-25 | Strength 5–8 reps, 60–120 s rest; power 120 s rest. | Strength ≤ 6 reps; strength and power 2–5 min rest (NSCA Essentials, 4th ed.). | Textbook |
+| 14-15 | Add 5–10 % load across the board. | 2.5–5 % for upper body (NSCA). | Textbook |
+| 14-29 | Muscle growth starts around week 8. | Measurable by weeks 3–4 (Seynnes 2007; Damas 2016). | Textbook |
+| 14-8 | Rest and ice for most injuries. | Relative rest with early graded loading; weak evidence for ice (PEACE & LOVE, Dubois & Esculier 2020). | Textbook |
+| Heat box | Heat stroke = "no sweating, hot dry skin". | Exertional heat stroke patients usually still sweat; key signs are confusion and core temp > 40 °C; cool first, then transport (NATA 2015; ACSM 2023). | Textbook |
+| 14-11 | Ham and egg whites as lean choices. | Ham is processed meat (IARC group 1); whole eggs are fine (DGA 2020–25). | Textbook |
+| 14-12 | 385–590 mL (13–20 fl oz) 30–60 min before exercise. | ~5–7 mL/kg at least 4 h before (ACSM 2007), or 500–600 mL 2–3 h before (NATA 2017). | Textbook |
+| 14-12 | 8–10 glasses of water a day. | EFSA 2010: total water 2.0 L (women) / 2.5 L (men), food included. | EFSA |
+| 14-39 | 3.2 km (2 mi) pass standard 21:00. | 22:00 since 2022 (age/sex-normed); AFT uses other standards (Army Directives 2022-05, 2025-06). | Not in guide |
+| 14-51 | Peak can't last more than 3 weeks. | Rule of thumb, not a physiological limit (Bosquet 2007; Meeusen 2013). | Noted |
+| Ch. 14 | ACFT (124×), leg tuck, standing power throw; running-skill assessments in Tables 14-6 and 14-7. | Change 2 leftovers: AFT since 1 June 2025, plank since 2022, throw dropped; running skill removed. | Generic movements |
+| Back matter | Glossary ACFT events; index "running skill"; DGA 2015–2020 link 404; army.mil/acft (now /aft); FM 7-0 (2016, now 2021); SOF nutrition guide linked on unofficial navyseals.com. | Stale after Change 2. | Current sources |
