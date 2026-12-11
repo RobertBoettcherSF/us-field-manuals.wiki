@@ -159,3 +159,23 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | Table 3-4 | No if-then planning. | If-then plans are the best-supported anti-procrastination tool, d ≈ 0.65 (Gollwitzer & Sheeran 2006). | Added |
 | 3-87 | Subjective measures "often sufficient". | Self-assessment correlates only r ≈ .29 with performance (Zell & Krizan 2014). | ≥1 objective measure per goal |
 | 3-36 | Too hard hurts motivation. | Performance rises with difficulty while commitment holds; learning goals for new tasks (Locke & Latham 2002). | Hard goals with commitment |
+| 4-20 | "Refuse to accept defeat. Never leave a fellow American behind." | Soldier's Creed: "I will never accept defeat. I will never quit. I will never leave a fallen comrade." | Creed wording and order (army.mil; ADP 6-22) |
+| Table 4-10 | "Provides Isolated Soldier Guidance to all" | Unexplained jargon, out of place as a character trait. | Civilian: doesn't leave a teammate alone |
+| 4-34 | "adversity stress" | Garbled; Table 4-18 has the correct title. | Table 4-18 wording |
+| 4-45 | "page 4 20" | Missing hyphen. | 4-20 |
+| 4-51 (C1) | "ability to exploit this advantage demonstrate…" | Broken sentence left by the C1 edit. | Rewritten |
+| 4-69 | "though sharing" | Should be "through". | Corrected |
+| 4-72 | "just a Soldier" | Should be "just as a Soldier". | Corrected |
+| 4-92 | "fairness and inclusiveness" | C1 renamed Table 4-58 and 4-94 but missed this list. | "fairness and respect" |
+| 4-93 | Team definition, uncredited. | Katzenbach & Smith 1993; "a small number of people" dropped. | Credited, keeps "small" (usually < 10) |
+| 4-100 | Health comes from being logical and clear-headed. | Cause and effect reversed compared with 4-85. | Health supports clear thinking |
+| 4-103 | Coaching "through the practice of self-actualization". | ADP 6-22: guides skills "during the practice of those skills". | ADP 6-22 |
+| 4-118 | "scope, schedule, time…" | Schedule and time duplicate; procurement and stakeholders missing (PMBOK 6th ed., 10 areas). | PMBOK list |
+| Tables 4-19 to 4-22 | "ATP 5.0-1" (5 times) | Should be ATP 5-0.1, as in 3-49 and 4-42. | ATP 5-0.1 |
+| Table 4-56 | Need indicator "uncomfortable with the status quo". | Logic inverted. | "comfortable" |
+| Table 4-56 | Course code L21 used twice. | Same number for two different courses. | Dropped |
+| Table 4-50 | "Removes emotions from decision-making". | Emotions are useful signals; the aim is regulation (Lerner et al. 2015; Damasio 1994). | Notices and regulates emotions |
+| Table 4-50 | Emotions need "release". | Venting tends to raise anger; reappraisal works better (Bushman 2002; Gross & John 2003). | Reappraise, talk to a confidant |
+| Table 4-21 + ~10 rows | Group brainstorming as a strength. | Individuals working alone produce more and better ideas (Diehl & Stroebe 1987; Mullen et al. 1991). | Brainwriting |
+| 4-115, Table 4-76 | Incentives boost motivation. | Expected tangible rewards can undermine motivation on interesting tasks; specific praise raises it (Deci, Koestner & Ryan 1999). | Specific praise; incentives for dull tasks |
+| Table 4-50 | "Reduce or eliminate … tobacco". | Cutting down barely lowers heart risk (Hackshaw et al. 2018). | Quit with support (Cochrane 2018); alcohol: no safe level (WHO 2023) |
