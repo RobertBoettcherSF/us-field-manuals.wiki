@@ -51,3 +51,7 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | 9-52 vs 3-20 | Task cohesion = "the amount of work Soldiers perform together". | Shared commitment to group goals, as 3-20 says (Carron et al. 1985). | Textbook |
 | 9-32 | Slow breathing helps "oxygen exchange". | ~6 breaths/min is right, but benefit is mainly heart-rate variability and calming (Lehrer & Gevirtz 2014). | Textbook |
 | Table 9-4 | "Running Skill Drills before and after each run". | Change 2 leftover (running skill removed). | Omit |
+| 10-22 | "Paragraphs 10-23 and 1-24". | Typo; the section runs 10-23 to 10-27. | n/a |
+| 10-5 | RFRA covers a policy that "hinders" religious exercise. | Legal test is "substantial burden", allowed only for a compelling interest by the least restrictive means (42 U.S.C. § 2000bb-1; DoDI 1300.17). | Not in guide (US law) |
+| 10-6 | Establishment Clause bars "unfair" use of authority to "unduly promote" religion. | Softer than the standard (no establishing, endorsing or coercing; since Kennedy v. Bremerton 2022, historical practices test). | Not in guide (US law) |
+| 10-8 | Calls DoD 5500.07-R a "DODD". | It is the Joint Ethics Regulation, not a directive; quote's origin unverified. | n/a |
