@@ -24,8 +24,3 @@ A companion wiki to [us-field-manuals](https://github.com/RobertBoettcherSF/us-f
 ## Licence
 
 The repo's own work (the catalogue structure, guides and wiki text) is MIT licensed. The manuals themselves are US government works and in the public domain (17 U.S.C. 105). This project is not official and not endorsed by the US Department of Defense.
-
-## Sidebar
-
-- [[Home]]
-- [[Reading Log Template]]
