@@ -9,3 +9,8 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | 4-37 | Motor neurons for large movements "may innervate a dozen muscle fibers"; for fine movements "several hundred fibers". | Reversed. Each fibre has one motor neuron; large-movement muscles have large motor units (hundreds to ~2,000 fibres per neuron, e.g. calf), fine-movement muscles small ones (~10 to ~100, e.g. eye, fingers). | Textbook |
 | 1-23 | Lists "running skills" as a special programme. | Leftover: Change 2 states running skill was removed. | Omit |
 | 2-8 | Lists "Running skill training" in weekly schedules. | Leftover: same as 1-23. | Omit |
+| Table 5-2 (base, sleep) | Base-period sleep plan "may involve withholding sleep to maximize adaptation". | Contradicts the manual's own 3-23 ("the more sleep obtained the better") and 4-32. Sleep restriction impairs recovery, repair and learning; no mainstream periodization model uses it. | Textbook: full sleep |
+| 5-10 vs 5-19 | Taper is 1-2 weeks (5-10) but 2-3 weeks (5-19, Table 5-2). | Inconsistent. Meta-analysis (Bosquet et al. 2007): about 8-14 days, volume cut ~41-60%. | Textbook: ~2 weeks |
+| 5-10 | Taper reduces "frequency and duration". | Textbook keeps frequency nearly unchanged (cut 20% or less), keeps intensity, shortens sessions. | Textbook |
+| Table 5-1 vs 5-18 | Build volume "moderate to high" (table) but "increased volume" (5-18). | Inconsistent. Classic linear periodization lowers volume as intensity rises. | Textbook |
+| 5-22 | Base-period guidance placed under the Recovery heading. | Misplaced paragraph. | Treat as base-period advice |
