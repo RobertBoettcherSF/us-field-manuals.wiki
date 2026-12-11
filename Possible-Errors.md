@@ -337,7 +337,7 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | H-8 | "Following the EXEVAL dialogues with the evaluated unit commander regarding EXEVAL results …" | Garbled (missing comma/verb form: "Following the EXEVAL, dialoguing with …") | Typo |
 | H-10 | "the **agreed upon** training objectives" | Compound adjective needs hyphens ("agreed-upon") | Typo |
 | I-14 vs 3-4, Fig 3-1, Table I-1, G-8 | I-14: crawl = leader walks through the objective, walk = dry or blank-fire rehearsal, run = live iteration. Table I-1: Tables I–II "crawl", III "walk", IV–VI "run". Fig 3-1: crawl = class, walk = lane training, run = FTX. G-8: crawl = certification lane | Four different mappings of crawl-walk-run within one manual | Inconsistency; the guide uses only the general definition from 3-4 (simple → complex) |
-| I-20 vs I-14 | I-20 sends readers to **AR 385-63** for surface danger zones and deviations; I-14 cites **DA Pam 385-63** for live-fire requirements | The detailed range-safety criteria are in DA Pam 385-63; AR 385-63 sets policy. The two paragraphs point to different publications for the same subject | Probable reference error (no guidance; weapons) |
+| I-20 vs I-14 | I-20 sends readers to **AR 385-63** for surface danger zones and deviations; I-14 cites **DA Pam 385-63** for live-fire requirements | Two different publications for related subjects; whether that was an error in 2021 isn't verified. Now moot: AR 385-63/MCO 3570.1D (23 May 2025) combines the regulation and DA Pam 385-63, which is inactive (see backmatter-notes.md) | Stale reference (no guidance; weapons) |
 | I-20 | "… debris, and components resulting from **the firing, launching, or detonation**." | Missing noun after "the" (e.g. "of weapons and munitions") | Typo |
 | I-7, I-12 (×2), I-23, I-24, I-37 | "**a** LFX" (6 times) | "LFX" is read as letters ("el-ef-ex"), so the article is "an" | Typo |
 | I-13 | "an individual or **units** ability" | Missing apostrophe ("unit's") | Typo |
@@ -379,3 +379,33 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | K-42, K-12 | Lessons are "always recorded" and shared in the after action report; the 4-step process ends with integrate and share | No step checks whether agreed actions were carried out; lessons count as learned only when applied in the next event | Darling, Parry & Moore 2005. Guide: each review opens by checking the last review's actions |
 | K-1 | "feedback that is immediate, direct, and **standards based**" | Elsewhere "standards-based" (2 times) | Typo |
 | K-13 | "the **8-Step Training Model**" | Capitalisation varies in the manual (2 × capitalised, 3 × "8-step training model") | Typo (consistency) |
+| Authentication page | "initial **distrubution** number (IDN) 116073" | "distribution" | Typo |
+| Introductory table (p. vii) | "after action review: Modifies the **defintion**." | "definition" | Typo |
+| Glossary, section II | "**multiechelon traininng**" (both formats) | "multiechelon training" | Typo |
+| Index (EPUB only) | "live-fire planning … **I-I**–I-39" | I-1–I-39 (PDF correct) | Typo (format-specific) |
+| Index (PDF only) | "live fire, **1-13**–I-15" (digit one) | I-13–I-15 (EPUB correct) | Typo (format-specific) |
+| Index (EPUB only) | Section heading "**l**–J–K" (lowercase L) | "I–J–K" (PDF correct) | Typo (format-specific) |
+| Index, "exercise control" | "exercise control, H-12" | EXCON is H-11; H-12 is the OPFOR team leader | Index error; guide cites H-11 |
+| Index, "crawl-walk-run method" | "live fire, I-15" | Crawl-walk-run for live fire is I-14; I-15 lists the events of one exercise | Index error; guide cites I-14 (no live-fire guidance is drawn from it) |
+| Index, "live-fire exercise" | "events, **1-15**" | 1-15 is about sustainable training and recovery; the events of one live-fire exercise are in I-15 (digit one for letter I) | Index error (probable) |
+| Index, "leader, responsibilities" | "…, E-14, E-20, E-26, E-6, E-8, K-24" and "4-2–4-3, 4-4" | Not in numeric order (E-6, E-8 belong before E-14); "4-2–4-3, 4-4" can be 4-2–4-4 | Order/format |
+| Index, four entries end in a comma | "standard, train to … 4-3,"; "standard, mission-essential task list, 2-3, 2-13,"; "leader, senior … H-7, H-8,"; "subordinate, training of, 1-19, 2-9, A-3," | Trailing comma with nothing after it (a dropped reference or a wrap artifact) | Typo (same in both formats) |
+| Index, "Facilitator" | "Facilitator. See also evaluator." (capital F) and "evaluator. See also facilitator. chief, H-5–H-6 …" with the sub-entries on the same line | Every other entry starts in lower case; cross-reference and sub-entries should be on separate lines | Order/format |
+| References, required publications | "ADP 7-0. Training. **(date TBD)**." | ADP 7-0 was 31 Jul 2019 when FM 7-0 was published; reissued 29 Apr 2024 (supersedes 2019). Listed last, after the FM entries | APD record ADP 7-0 (29 Apr 2024) |
+| References, Army publications | "FM 6-22. Leader Development. 30 June 2015." | Replaced by FM 6-22 *Developing Leaders*, 1 Nov 2022, incl. Change 2 (20 Feb 2025) | APD record FM 6-22 |
+| References, websites | "Central Army Registry (CAR). https://atiam.train.army.mil/catalog/dashboard" | APD records give https://atiam.atis.army.mil/catalog/#/dashboard | APD records (TC 3-20.0, ADP 7-0, FM 7-0) |
+| References, Army publications | "AR 350-1 … 10 January 2018." | 10 Jan 2018 was the effective date (publication date 10 Dec 2017); replaced by AR 350-1 of 1 Jun 2025 (Change 001, 27 Jun 2025) | APD record AR 350-1 |
+| References, Army publications | "AR 385-63/MCO 3570.1C. Range Safety. **29 February 2012**." | Date is 30 January 2012; replaced by AR 385-63/MCO 3570.1D of 23 May 2025 | APD record AR 385-63; AR 385-63 (2025) supersession line |
+| References, Army publications | "DA Pam 385-63. Range Safety. 16 April 2014." | Inactive; superseded by AR 385-63/MCO 3570.1D (23 May 2025), which combines the pamphlet and the regulation | APD record DA Pam 385-63 |
+| References, Army publications | "TC 7-100. Hybrid Threat. 26 November 2010." | Inactive: rescinded by its proponent 13 Aug 2026, no named replacement; cited at C-15 and H-12 | APD record TC 7-100 |
+| References, Army publications | "ATP 5-19. Risk Management. 14 April 2014." | Replaced by ATP 5-19 of 9 Nov 2021 (prescribes DD Form 2977) | APD record ATP 5-19 |
+| References, required publications | "FM 1-02.1. Operational Terms. 09 March 2021." | Replaced by FM 1-02.1 of 30 May 2026 | APD record FM 1-02.1 |
+| References, required publications | "FM 1-02.2. Military Symbols. 10 November 2020." | Replaced by FM 1-02.2 of 23 Jan 2025 (incl. Change 1) | APD record FM 1-02.2 |
+| References, Army publications | "STP 21-1-SMCT. Warrior Skills Level 1. 07 November 2019." | Replaced by STP 21-1-SMCT of 20 Nov 2025 | APD record STP 21-1-SMCT |
+| References, Army publications | "FM 6-27/MCTP 11-10C … 07 August 2019." and "FM 7-22 … 01 October 2020." | Both now published with changes: FM 6-27 incl. Change 2 (21 May 2025); FM 7-22 incl. Change 2 (7 Aug 2025) | APD records; cite base date + change |
+| References, Army publications | "DOD Dictionary of Military and Associated Terms. January 2021." | Newer editions exist (June 2025 edition published; latest not confirmed) | Joint Staff doctrine library |
+| References, Army publications | "STP 21-24 SMCT. Warrior Leader Skills Level 2, 3, and 4. 09 September 2008." | Official number is STP 21-24-SMCT (hyphen); same slip in Table B-1 | APD STP list |
+| Glossary, section I | "TRADOC — United States Army Training and Doctrine Command"; "FORSCOM — United States Army Forces Command"; preface: proponent "Combined Arms Center" | TRADOC and Army Futures Command merged into T2COM (1 Oct 2025); FORSCOM, Army North and Army South became Western Hemisphere Command (5 Dec 2025); APD lists T2COM as proponent | APD record; GO 2025-23 and 2025-24 |
+| Glossary, section I | "Reg — regulation" | Never used in the manual; the references use "AR" | Drop |
+| Glossary, section I | Lists "2LT" but not CPT (34 uses), SFC, LTC, COL, 1LT, 1SG | Rank abbreviations are listed inconsistently | Guide uses no ranks |
+| Glossary, sections I–II | EXEVAL is an acronym entry; no entry for "external evaluation" (defined in H-1 and 5-6), "blended training" (J-8) or "integrated training environment" (J-9) | Glossary Section II holds only 8 terms, while the text defines more terms the preface says appear in both places | Guide glossary defines them in plain words |
