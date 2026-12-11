@@ -125,3 +125,22 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | Callout p. 1-6 | Walking around is "the most effective" method. | Unsourced; badly done walk-arounds can backfire (Tucker & Singer 2015). | Useful, not best |
 | 1-28 | "Six leadership levels" plus self-management. | 7 stages from the Leadership Pipeline (Charan et al. 2001), uncredited; ADP 6-22 uses 3 levels. | Credited |
 | Acknowledgements | "4-65–3-71"; "2 134". | Typos (3-65 to 3-71). | n/a |
+| 2-23 | "Tables 2-3 through 2-8 (see pages 2-6–2-11)." | Tables are on pp. 2-8–2-13; stray full stop. | pp. 2-8–2-13 |
+| 2-26 | "values, conscious and sense of purpose" | Should be "conscience". | Corrected |
+| 2-28 | "2-28. 2-28.Intellect…" | Paragraph number printed twice. | Corrected |
+| 2-88 | "issues light of" | Should be "in light of". | Corrected |
+| Table 2-1 (C1) | "promote innovation and by proactively seeking" | Grammar slip left by the C1 edit. | Corrected |
+| 2-133 | Screening tools at the same bullet level as the main steps. | Nesting lost. | Nested list |
+| 2-140 | "many background and cultures" | Should be "backgrounds". | Corrected |
+| Story p. 2-34 | "hung LT Williams out to dry" | The lieutenant is LT Taylor; Williams is the captain. | LT Taylor |
+| Box p. 2-31 | Grant became "the Union Army's Commander in Chief". | General-in-Chief (Mar 1864); the President is Commander in Chief (US Const. Art. II §2). | General-in-Chief |
+| Box p. 2-31 | "Grant promoted McPherson to major general". | Presidential appointment with Senate confirmation, on Grant's recommendation. | On Grant's recommendation |
+| Table 2-2 | Learning principles, uncredited. | Merrill's First Principles of Instruction (Merrill 2002, ETR&D 50). | Credit Merrill |
+| 2-83 | "more positive relative to negative reinforcement" | Negative reinforcement = removing something unpleasant to strengthen behaviour, not criticism (Skinner 1953). | "More encouragement than correction" |
+| 2-70 | Guided discovery is "more effective than prescriptive methods". | Only with enough prior knowledge; novices learn better from demonstration (Alfieri et al. 2011; Kirschner, Sweller & Clark 2006). | Demonstrate for beginners, ask questions of experienced people |
+| 2-43 vs 2-48 | "As soon as possible" vs "wait until after the AAR". | Contradiction; immediate suits beginners, delayed suits complex tasks (Shute 2008). | Brief cue at once, full debrief later |
+| 2-97 | Don't formally match mentors. | Formal mentoring also works, especially with mentee input (Underhill 2006; Allen, Eby & Lentz 2006). | Matched pool, mentee chooses |
+| 2-100, 2-108 | Mentoring improves performance and productivity. | Small effects, larger for satisfaction than performance (Allen et al. 2004; Eby et al. 2008). | Moderate evidence |
+| 2-129 vs 2-2 | Development happens "even if supervisors do nothing". | Contradicts 2-2; experience needs feedback to become learning (Kolb 1984; DeRue & Wellman 2009). | Stretch plus feedback |
+| 2-78 | Scale 1–10. | Solution-focused scaling uses 0–10 (de Shazer 1985). | 0–10 |
+| 2-133 | References as a screening tool. | Weak predictor (r ≈ .26) vs structured interview ≈ .42 (Schmidt & Hunter 1998; Sackett et al. 2022). | Rank by validity |
