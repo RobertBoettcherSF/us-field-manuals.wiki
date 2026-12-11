@@ -412,5 +412,5 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 
 ## FM 6-0 Commander and Staff Organization and Operations (May 2022)
 
-| Para | Manual says | Textbook/check | Type |
+| Para | Manual says | Textbook / issue | Guide follows |
 |---|---|---|---|
