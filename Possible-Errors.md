@@ -19,10 +19,10 @@ Our own commentary, not part of any manual. Where a manual looks wrong or unclea
 | Table 6-5 vs 6-6 | Zones in % of max HR (6-5); Karvonen uses % of HR reserve (6-6), but 6-6 caption calls the result "60% to 80% of age-predicted MHR". | Two methods mixed and mislabelled. For age 30: 60-80% HRR = 138-164 bpm, 60-80% HRmax = 114-152 bpm. ACSM keeps them separate. | Karvonen (HR reserve), labelled |
 | 6-32 | Aerobic training "reduces the Soldier's lean muscle". | Overstated: only with very high volume, calorie deficit or no strength training. | Textbook |
 | 6-33 vs 4-8 | Anaerobic glycolysis "30 seconds to three minutes" vs up to 90 seconds in 4-8. | Inconsistent within the manual. | Note both |
-| Table 6-5 examples | 800 m in 3:45 (zone 3) and 1 mile in 7:30 (zone 2) are the same pace. | Example column unexplained / inconsistent. | Omit examples |
+| Table 6-5 examples | 800 m in 3:45 (zone 3) and 1.6 km (1 mile) in 7:30 (zone 2) are the same pace (about 4:40 min/km). | Example column unexplained / inconsistent. | Omit examples |
 | 6-5 vs 4-26 | "Absolute workload" = a person's maximum capacity (6-5) vs the task's demand (4-26). | Inconsistent definition. | Use 4-26 |
-| Table 7-3 | Times vs "3 mph": 2 mi in 35±5 min, 4 mi in 65±5 min, then 4 mi in 90±5 min. | Inconsistent: implied paces are 3.0-4.0, 3.4-4.0 and 2.5-2.8 mph. | Use stated times; label pace as derived |
-| Table 7-3 vs 7-9 | Weeks 4 and 8 raise load and distance together; week 8 jumps ~20-25 lb; loads reach 60-80 lb. | Breaks 7-9's one-change-per-week and 30%-of-body-weight caution. Load-carriage research (Knapik et al.): gradual increases (~10%/week), sustained loads ≤ ~30% body weight. | Textbook |
+| Table 7-3 | Times vs "4.8 km/h (3 mph)": 3.2 km (2 mi) in 35±5 min, 6.4 km (4 mi) in 65±5 min, then 6.4 km (4 mi) in 90±5 min. | Inconsistent: implied speeds are 4.8-6.4 km/h (3.0-4.0 mph), 5.5-6.4 km/h (3.4-4.0 mph) and 4.0-4.5 km/h (2.5-2.8 mph). | Use stated times; label speed as derived |
+| Table 7-3 vs 7-9 | Weeks 4 and 8 raise load and distance together; week 8 jumps ~9-11 kg (20-25 lb); loads reach 27-36 kg (60-80 lb). | Breaks 7-9's one-change-per-week and 30%-of-body-weight caution. Load-carriage research (Knapik et al.): gradual increases (~10%/week), sustained loads ≤ ~30% body weight. | Textbook |
 | 7-9 vs Table 7-2 | Ruck march every week (7-9) but only weeks 2 and 4 in Table 7-2. | Inconsistent. | One march per week |
 | 7-12 | All soldiers complete the advanced swimmer level annually; also only water units need it. | Self-contradictory; probably means basic level. | Basic level for all |
 | 7-13 | Trainer recertification "annually" and "every two years". | Self-contradictory. | Note both |
