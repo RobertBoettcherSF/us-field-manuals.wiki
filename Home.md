@@ -15,8 +15,8 @@ A companion wiki to [us-field-manuals](https://github.com/RobertBoettcherSF/us-f
 |---|---|---|---|---|
 | FM 7-22 | Holistic Health and Fitness | Oct 2020 incl. C2 | [[FM-7-22]] ([[FM-7-22-Reading-Log]]) | [Physical readiness](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/physical-readiness.md) |
 | FM 6-22 | Developing Leaders | Nov 2022 incl. C2 | [[FM-6-22]] ([[FM-6-22-Reading-Log]]) | [Developing leaders](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/developing-leaders.md) |
-| FM 7-0 | Training | Jun 2021 | [[FM-7-0]] ([[FM-7-0-Reading-Log]]) | [PR #4](https://github.com/RobertBoettcherSF/us-field-manuals/pull/4) (in review) |
-| FM 6-0 | Commander and Staff Organization and Operations | May 2022 | [[FM-6-0]] ([[FM-6-0-Reading-Log]]) | [PR #5](https://github.com/RobertBoettcherSF/us-field-manuals/pull/5) (in review): [Team coordination](https://github.com/RobertBoettcherSF/us-field-manuals/blob/guide/fm-6-0-team-coordination/guides/team-coordination.md) and 2 more guides |
+| FM 7-0 | Training | Jun 2021 | [[FM-7-0]] ([[FM-7-0-Reading-Log]]) | [Training management](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/training-management.md) (merged) |
+| FM 6-0 | Commander and Staff Organization and Operations | May 2022 | [[FM-6-0]] ([[FM-6-0-Reading-Log]]) | [Team coordination](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/team-coordination.md), [Base and information](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/base-and-information.md), [Rehearsals, reviews and drills](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/rehearsals-reviews-and-drills.md) (merged) |
 
 ## Policy
 

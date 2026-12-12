@@ -108,7 +108,7 @@ Decisions by the project owner while reading, applied to the guide.
 - FM 5-0, *Planning and Orders Production* (4 November 2024, with Change 1 of 11 August 2025; the manual cites 16 May 2022)
 - FM 6-02, *Signal Support to Operations* (13 September 2019; source of the PACE material)
 - ADP 3-0, *Operations* (21 March 2025; warfighting functions changed)
-- [[FM-7-0]], *Training* (the repo's [Training management](https://github.com/RobertBoettcherSF/us-field-manuals/blob/guide/fm-7-0-training/guides/training-management.md) guide; the review report format is shared)
+- [[FM-7-0]], *Training* (the repo's [Training management](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/training-management.md) guide; the review report format is shared)
 - AR 11-33, *Army Lessons Learned Program* (28 July 2022) and CALL Handbook 11-33 (June 2011; the source of Appendix F)
 - ISO 22301:2019 (business continuity), HSEEP (2020 revision; exercises and rehearsals)
 
@@ -118,10 +118,10 @@ Parts used: Chapters 1–9 and Appendices A–C, E and F. Appendix D is errors o
 
 **Split decision (2026-12-12):** the draft material came to about 26,000 words (about 52 A4 pages), so it is split into three guides under the ~25-page rule, each under 12,500 words (counted without table marks).
 
-Guides on branch [`guide/fm-6-0-team-coordination`](https://github.com/RobertBoettcherSF/us-field-manuals/tree/guide/fm-6-0-team-coordination/guides), proposed in [PR #5](https://github.com/RobertBoettcherSF/us-field-manuals/pull/5) (open, not merged):
+Guides on main, merged on 2026-12-12 via [PR #5](https://github.com/RobertBoettcherSF/us-field-manuals/pull/5):
 
-- [`guides/team-coordination.md`](https://github.com/RobertBoettcherSF/us-field-manuals/blob/guide/fm-6-0-team-coordination/guides/team-coordination.md): hub, about 9,800 words; intent and delegation, areas and estimates, weekly rhythm and meetings, decision papers, briefings, corrections; templates T1–T4; the plain-word glossary; sources and further reading.
-- [`guides/base-and-information.md`](https://github.com/RobertBoettcherSF/us-field-manuals/blob/guide/fm-6-0-team-coordination/guides/base-and-information.md): about 8,100 words; organising a base, continuity, duty lead and shifts, records and handover, backup communications, liaison.
-- [`guides/rehearsals-reviews-and-drills.md`](https://github.com/RobertBoettcherSF/us-field-manuals/blob/guide/fm-6-0-team-coordination/guides/rehearsals-reviews-and-drills.md): about 6,000 words; rehearsals, drills, review reports; templates T5–T8.
+- [`guides/team-coordination.md`](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/team-coordination.md): hub, about 9,800 words; intent and delegation, areas and estimates, weekly rhythm and meetings, decision papers, briefings, corrections; templates T1–T4; the plain-word glossary; sources and further reading.
+- [`guides/base-and-information.md`](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/base-and-information.md): about 8,100 words; organising a base, continuity, duty lead and shifts, records and handover, backup communications, liaison.
+- [`guides/rehearsals-reviews-and-drills.md`](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/rehearsals-reviews-and-drills.md): about 6,000 words; rehearsals, drills, review reports; templates T5–T8.
 
-The guides link to the [[FM-7-0]] training guide ([PR #4](https://github.com/RobertBoettcherSF/us-field-manuals/pull/4)) by path and share its review terms and report format. PR #5 sets FM 6-0 to distribution A in `data/manuals.csv`, adds three README rows and regenerates `INDEX.md`; it will conflict slightly with PR #4 on the README and INDEX lines. Where the manual disagrees with the textbook, the guides follow the textbook and the row is in [[Possible Errors]].
+The guides link to the [[FM-7-0]] [training guide](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/training-management.md) (merged via [PR #4](https://github.com/RobertBoettcherSF/us-field-manuals/pull/4)) by path and share its review terms and report format. PR #5 set FM 6-0 to distribution A in `data/manuals.csv`, added three README rows and regenerated `INDEX.md` (README conflict with PR #4 resolved before merging). Where the manual disagrees with the textbook, the guides follow the textbook and the row is in [[Possible Errors]].
