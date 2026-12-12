@@ -114,4 +114,14 @@ Decisions by the project owner while reading, applied to the guide.
 
 ## Notes for the guide
 
-Parts used: Chapters 1–9 and Appendices A–C, E and F. Appendix D is errors only. Planned guide: `guides/team-coordination.md`, on the branch `guide/fm-6-0-team-coordination` (branch not created yet). **Status 2026-12-12:** the draft material from all parts, with the glossary and sources, comes to about 26,000 words (about 52 A4 pages), more than twice the planned limit of about 12,500 words (about 25 pages). A split into several guides has been proposed and awaits a decision; this page will link the guide or guides once the pull request is open. Where the manual disagrees with the textbook, the guide follows the textbook and the row is in [[Possible Errors]]. Distribution for FM 6-0 in `data/manuals.csv` is to become `A` in the same pull request.
+Parts used: Chapters 1–9 and Appendices A–C, E and F. Appendix D is errors only.
+
+**Split decision (2026-12-12):** the draft material came to about 26,000 words (about 52 A4 pages), so it is split into three guides under the ~25-page rule, each under 12,500 words (counted without table marks).
+
+Guides on branch [`guide/fm-6-0-team-coordination`](https://github.com/RobertBoettcherSF/us-field-manuals/tree/guide/fm-6-0-team-coordination/guides), proposed in [PR #5](https://github.com/RobertBoettcherSF/us-field-manuals/pull/5) (open, not merged):
+
+- [`guides/team-coordination.md`](https://github.com/RobertBoettcherSF/us-field-manuals/blob/guide/fm-6-0-team-coordination/guides/team-coordination.md): hub, about 9,800 words; intent and delegation, areas and estimates, weekly rhythm and meetings, decision papers, briefings, corrections; templates T1–T4; the plain-word glossary; sources and further reading.
+- [`guides/base-and-information.md`](https://github.com/RobertBoettcherSF/us-field-manuals/blob/guide/fm-6-0-team-coordination/guides/base-and-information.md): about 8,100 words; organising a base, continuity, duty lead and shifts, records and handover, backup communications, liaison.
+- [`guides/rehearsals-reviews-and-drills.md`](https://github.com/RobertBoettcherSF/us-field-manuals/blob/guide/fm-6-0-team-coordination/guides/rehearsals-reviews-and-drills.md): about 6,000 words; rehearsals, drills, review reports; templates T5–T8.
+
+The guides link to the [[FM-7-0]] training guide ([PR #4](https://github.com/RobertBoettcherSF/us-field-manuals/pull/4)) by path and share its review terms and report format. PR #5 sets FM 6-0 to distribution A in `data/manuals.csv`, adds three README rows and regenerates `INDEX.md`; it will conflict slightly with PR #4 on the README and INDEX lines. Where the manual disagrees with the textbook, the guides follow the textbook and the row is in [[Possible Errors]].
