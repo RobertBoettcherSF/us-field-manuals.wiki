@@ -17,6 +17,7 @@ A companion wiki to [us-field-manuals](https://github.com/RobertBoettcherSF/us-f
 | FM 6-22 | Developing Leaders | Nov 2022 incl. C2 | [[FM-6-22]] ([[FM-6-22-Reading-Log]]) | [Developing leaders](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/developing-leaders.md) |
 | FM 7-0 | Training | Jun 2021 | [[FM-7-0]] ([[FM-7-0-Reading-Log]]) | [Training management](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/training-management.md) (merged) |
 | FM 6-0 | Commander and Staff Organization and Operations | May 2022 | [[FM-6-0]] ([[FM-6-0-Reading-Log]]) | [Team coordination](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/team-coordination.md), [Base and information](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/base-and-information.md), [Rehearsals, reviews and drills](https://github.com/RobertBoettcherSF/us-field-manuals/blob/main/guides/rehearsals-reviews-and-drills.md) (merged) |
+| FM 5-0 | Planning and Orders Production | Nov 2024 incl. C1 | [[FM-5-0]] | Planned: planning; written plans and task sheets; adapting and assessing plans |
 
 ## Policy
 
